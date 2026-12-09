@@ -111,3 +111,5 @@ lecture possible.
 Le client cloud suit [aiopurpleair](https://github.com/bachya/aiopurpleair)
 (MIT, Aaron Bach), la bibliothèque qu'utilise Home Assistant : endpoint,
 en-tête de la clé, codes d'erreur. Voir `THIRD_PARTY_NOTICES.md`.
+
+PurpleAir et son logo sont des marques de PurpleAir, Inc. Cette intégration est non officielle, sans lien avec PurpleAir, Inc. ni approuvée par PurpleAir, Inc.

@@ -161,6 +161,7 @@
 - **Bounded answers**: 64 KB, 10 s per request, one concatenation at the end
   (linear); no redirection followed. At most 6 sensors x 6 features per
   minute: far below the budget of 300 states a minute.
+- No logo (2026-12-09): the terms of service (purpleair.com/policies/terms-of-service) grant no right on the PurpleAir trademark or logos; press page (purpleair.com/press) is news only, no kit. Owner PurpleAir, Inc. read in the footer of purpleair.com.
 
 ## Ideas
 

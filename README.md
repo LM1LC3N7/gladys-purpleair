@@ -35,3 +35,5 @@ The cloud client follows [aiopurpleair](https://github.com/bachya/aiopurpleair)
 ## License
 
 Apache-2.0, see `LICENSE`.
+
+PurpleAir and its logo are trademarks of PurpleAir, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by PurpleAir, Inc.

@@ -102,3 +102,5 @@ the last values (PM1 included) and the time of the next possible read.
 The cloud client follows [aiopurpleair](https://github.com/bachya/aiopurpleair)
 (MIT, Aaron Bach), the library Home Assistant uses: endpoint, header of the
 key, error codes. See `THIRD_PARTY_NOTICES.md`.
+
+PurpleAir and its logo are trademarks of PurpleAir, Inc. This integration is unofficial and is not affiliated with, endorsed or sponsored by PurpleAir, Inc.
